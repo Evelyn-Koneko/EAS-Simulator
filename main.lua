@@ -99,7 +99,7 @@
 
         Orgs = {
             EAS = "An EAS Participant has";
-            NWS = "The National Weather Service has";
+            WXR = "The National Weather Service has";
             CIV = "Civil Authorities have";
             PEP = "The National Public Warning System has";
         }
@@ -234,7 +234,7 @@ function love.load()
 
     easOrgs = {
         EAS = "Broadcast Station\nor Cable System";
-        NWS = "National Weather Service";
+        WXR = "National Weather Service";
         CIV = "Civil Authorities";
         PEP = "National Public Warning System";
     }
