@@ -244,18 +244,25 @@ function love.load()
         ADR = "Administrative Message";
         AVA = "Avalanche Watch";
         AVW = "Avalanche Warning";
+        BHW = "Biological Hazard Warning";
         BLU = "Blue Alert";
+        BWW = "Boil Water Warning";
         BZW = "Blizzard Warning";
         CAE = "Child Abduction Emergency";
         CDW = "Civil Danger Warning";
         CEM = "Civil Emergency Message";
         CFA = "Costal Flood Watch";
         CFW = "Costal Flood Warning";
+        CHW = "Chemical Hazard Warning";
+        DBA = "Dam Watch";
+        DBW = "Dam Break Warning";
+        DEW = "Contagious Disease Warning";
         DMO = "Practice or Demo Warning";
         DSW = "Dust Storm Warning";
         EAN = "National Emegency Message";
         EAT = "Emergency Action Termination";
         EQW = "Earthquake Warning";
+        EVA = "Evacuation Watch";
         EVI = "Evacuation Immediate";
         EWW = "Extreme Wind Warning";
         FFA = "Flash Flood Watch";
@@ -266,6 +273,7 @@ function love.load()
         FLS = "Flood Statement";
         FRW = "Fire Warning";
         FCA = "Freeze Watch";
+        FCW = "Food Contamination Warning";
         FZW = "Freeze Warning";
         HLS = "Hurricane Local Statement";
         HMW = "Hazardous Materials Warning";
@@ -273,12 +281,16 @@ function love.load()
         HUW = "Hurricane Warning";
         HWA = "High Wind Watch";
         HWW = "High Wind Warning";
+        IBW = "Iceberg Warning";
+        IFW = "Industrial Fire Warning";
         LAE = "Local Area Emergency";
         LEW = "Law Enforcement Warning";
+        LSW = "Landslide Warning";
         MEP = "Missing and Endangered Persons";
         NPT = "Nationwide Test of the Emergency Alert System";
         NST = "National Silent Test"; --wtf?? why would this be on tv
         NUW = "Nuclear Power Plant Warning";
+        POS = "Power Outage Statement";
         RHW = "Radiological Hazard Warning";
         RMT = "Required Monthly Test";
         RWT = "Required Weekly Test";
@@ -302,6 +314,9 @@ function love.load()
         VOW = "Volcano Warning";
         WSA = "Winter Storm Watch";
         WSW = "Winter Storm Warning";
+        WFA = "Wildfire Watch";
+        WFW = "Wildfire Warning";
+
 
     }
 
