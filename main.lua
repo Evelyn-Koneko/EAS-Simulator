@@ -382,9 +382,8 @@ function love.load()
 
 
 
-    printText = "EMERGENCY ALERT SYSTEM\n\n\n" .. 
+    printText = "EMERGENCY ALERT SYSTEM\n\n\n\n" .. 
     --message .. 
-    "\n\n" .. 
     org .. 
     "\n\n" .. 
     "Issued a\n\n" .. 
@@ -407,7 +406,7 @@ function love.draw()
 
     local font = love.graphics.newFont("FONT.ttf")
 
-    love.graphics.print(message, font, messageX, height/4, 0, 3)
+    love.graphics.print(message, font, messageX, height/4.5, 0, 3)
 
     love.graphics.printf(printText, font,  0, height / 7, width/3, "center", 0, 3)
 
