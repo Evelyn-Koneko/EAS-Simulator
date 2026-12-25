@@ -219,7 +219,6 @@ function love.load()
 
     }
 
-
     easFormat = {
 
         "MARKER";
@@ -349,9 +348,9 @@ function love.load()
         i=i-1
     end
 
-    purge = header[5] 
+    purge = header[5 + i] 
 
-    callsign = header[7]
+    callsign = header[7 + i]
 
 
 
