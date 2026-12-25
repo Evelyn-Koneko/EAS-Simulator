@@ -6,6 +6,6 @@ this tries to simulate an EASyPLUS screen (since i guess thats the most well kno
 
 you need a valid WAVE file titled "eas.wav" with a valid SAME header to view an alert.
 
-you will also need multimon-ng and ffmpeg for this to work
+this requires multimon-ng, ffmpeg and the love2d framework
 
 so yeah thats it bye!
