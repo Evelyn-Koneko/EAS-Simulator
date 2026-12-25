@@ -151,6 +151,27 @@
         return message
     end
 
+    function parseCounties()
+            local locations = {}
+    
+            local i = #header
+            while header[i] ~= "+" do
+                i = i - 1
+            end
+            table.remove(header, i)
+            i = i - 1
+            -- i is now the end of the location codes
+            local locationCodesPos = i
+
+            table.insert(locations, header[4]) -- starts at 4
+            while i ~= 4 do
+                table.insert(locations, header[i])
+                i=i-1
+            end
+            return locations
+    end
+
+
 --- helper functions
 
 function love.load()
@@ -348,23 +369,7 @@ function love.load()
 
     messageEvent = header[3]
 
-    locations = {header[4]} -- starts at 4
-    
-    local i = #header
-    while header[i] ~= "+" do
-        i = i - 1
-    end
-    table.remove(header, i)
-    i = i - 1
-
-    -- i is now the end of the location codes
-
-    local locationCodesPos = i
-
-    while i ~= 5 do
-        i=i-1
-        table.insert(locations, header[i])
-    end
+    locations = parseCounties()
 
     purge = header[locationCodesPos + 1] 
 
