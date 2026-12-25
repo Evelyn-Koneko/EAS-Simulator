@@ -361,7 +361,7 @@ function love.load()
 
     local locationCodesPos = i
 
-    while i ~= 4 do
+    while i ~= 5 do
         i=i-1
         table.insert(locations, header[i])
     end
