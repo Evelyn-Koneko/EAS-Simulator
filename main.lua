@@ -90,8 +90,24 @@
         
     function getPurgeTime(time)
         --formatted HHMM
+        local hrs = tonumber(time:sub(1, 2))
+        local min = tonumber(time:sub(3, 4))
 
-        return time:sub(1, 2) .. ":" .. time:sub(3, 4) .. " UTC"
+        local issuehrs = tonumber(issue:sub(4, 5))
+        local issuemins = tonumber(issue:sub(6, 7))
+
+        issuehrs = issuehrs + hrs
+        issuemins = issuemins + min
+
+        while issuemins >= 60 do
+            issuemins = issuemins - 60
+            issuehrs = issuehrs + 1 
+        end
+        while issuehrs >= 24 do
+            issuehrs = issuehrs - 24
+        end
+
+        return tostring(issuehrs) .. ":" .. tostring(issuemins) .. " UTC"
 
     end
 
@@ -342,21 +358,27 @@ function love.load()
     i = i - 1
 
     -- i is now the end of the location codes
-    table.insert(locations, header[i])
+
+    local locationCodesPos = i
+
     while i ~= 4 do
-        table.insert(locations, header[i])
         i=i-1
+        table.insert(locations, header[i])
     end
 
-    purge = header[5 + i] 
+    purge = header[locationCodesPos + 1] 
 
-    callsign = header[7 + i]
+    issue = header[locationCodesPos + 2]
+
+    callsign = header[locationCodesPos + 3]
 
 
 
     message = messageFormat(messageOrg, messageEvent, locations, purge, callsign)
 
     messageX = width + (25*2)
+
+    print(message)
 
 
 
