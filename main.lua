@@ -357,7 +357,7 @@ function love.load()
 
     message = messageFormat(messageOrg, messageEvent, locations, purge, callsign)
 
-    messageX = width + 10
+    messageX = width + (25*2)
 
 
 
@@ -375,9 +375,9 @@ function love.load()
 end
 
 function love.update(dt)
-    messageX = messageX - 1
-    if messageX <= -(width + #message * 20 + 10) then
-        messageX = width + 10
+    messageX = messageX - 150 * dt
+    if messageX <= -(width + (#message * 25)) then
+        messageX = width + (25*2)
     end
 end
 
